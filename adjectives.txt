@@ -1,0 +1,12 @@
+shiny
+silent
+frozen
+dark
+ancient
+crimson
+radiant
+hidden
+burning
+eternal
+lunar
+celestial

@@ -1,0 +1,12 @@
+emerald
+gold
+ruby
+silver
+sapphire
+platinum
+diamond
+amethyst
+opal
+palladium
+jade
+topaz
