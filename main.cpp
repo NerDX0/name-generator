@@ -25,7 +25,9 @@ int main() {
 
     std::random_device rd;
     std::mt19937 gen(rd());
-    std::uniform_int_distribution<std::size_t> dist(0, 11);
+    std::uniform_int_distribution<std::size_t> DistAdj(0, (adjectives.size() - 1));
+    std::uniform_int_distribution<std::size_t> DistMat(0, (materials.size() - 1));
+
 
     do {
         std::cout << "Enter the number of names to generate (1-31999, 0 to exit): ";
@@ -33,7 +35,7 @@ int main() {
         std::cin >> amount;
         if (amount > 0 && amount < 32000) {
             for (int i = 0; i < amount; i++) {
-                std::cout << adjectives[dist(gen)] << "-" << materials[dist(gen)] << std::endl;
+                std::cout << adjectives[DistAdj(gen)] << "-" << materials[DistMat(gen)] << std::endl;
             }
         }
         else {
